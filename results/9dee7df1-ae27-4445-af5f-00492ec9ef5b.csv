@@ -1,0 +1,2 @@
+Algoritmo,CosteMuestraPenalizado,CosteTotal,CosteFueraMuestra,Silhouette,DaviesBouldin,SeparacionMinima,GruposVacios
+K-means,0.648192692746912,0.64660770496833,0.646408226706144,0.64800945749749,0.652939727723533,2.66073934371512,0
