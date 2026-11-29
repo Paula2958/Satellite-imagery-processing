@@ -4,7 +4,7 @@
 
 ![MATLAB](https://img.shields.io/badge/MATLAB-Procesamiento%20de%20Imágenes-orange)
 ![Sentinel-2](https://img.shields.io/badge/Datos-Sentinel--2-blue)
-![Estado](https://img.shields.io/badge/Estado-En%20desarrollo-yellow)
+![Estado](https://img.shields.io/badge/Estado-Completado-brightgreen)
 ![Universidad](https://img.shields.io/badge/Universidad-ULPGC-green)
 
 ## Descripción del proyecto
@@ -739,4 +739,7 @@ En conjunto, el proyecto proporciona una metodología reproducible para estudiar
 - [x] Documentación de las instrucciones de ejecución.
 - [x] Redacción de la memoria científica final.
 - [x] Preparación de la presentación final.
+
+---
+
 
